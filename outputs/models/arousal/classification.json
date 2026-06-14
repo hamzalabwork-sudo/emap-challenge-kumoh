@@ -1,0 +1,7 @@
+{
+  "approach": "dedicated-clf",
+  "threshold": 0.5,
+  "smoothing_window": 5,
+  "oof_f1": 0.6000292102891462,
+  "val_f1": 0.6255738252232702
+}

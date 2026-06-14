@@ -1,0 +1,6 @@
+stage,arousal_rmse,heartrate_rmse,gsr_rmse,arousal_f1
+naive_mean,0.32257,9.4293,1.028e-05,
+raw256_eeg_lightgbm,0.32492,9.5706,1.0163e-05,0.5936
++feature_engineering,0.31723,9.7362,1.016e-05,0.6271
++shrink_to_mean,0.31367,9.4293,1.016e-05,0.6256
++stimulus_prior_FINAL,0.30909,9.3509,1.019e-05,0.6256

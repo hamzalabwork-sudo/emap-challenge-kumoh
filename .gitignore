@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+*/.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dataset (obtain from the official EMAP challenge — see README)
+train/
+val/
+
+# Regenerable artifacts
+outputs/cache/
+outputs/predictions/
+outputs/reports/*.log

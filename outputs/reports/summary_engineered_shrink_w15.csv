@@ -1,0 +1,4 @@
+target,cv_rmse,val_rmse,val_naive,model,window,shrink,n_features,seconds,cls_approach,cls_oof_f1,cls_val_f1
+arousal,0.303893,0.313672,0.322569,lightgbm,5,0.541,64,37.6,dedicated-clf,0.6000292102891462,0.6255738252232702
+heartrate,12.015217,9.429282,9.429282,ridge,1,0.0,64,33.9,,,
+gsr,7e-06,1e-05,1e-05,ridge,15,0.357,64,31.5,,,

@@ -1,0 +1,4 @@
+target,cv_rmse,val_rmse,model,smoothing_window,n_features,seconds,cls_approach,cls_oof_f1,cls_val_f1
+arousal,0.3082013682650458,0.3172335306794812,lightgbm,15,64,128.2,dedicated-clf,0.5999595183392576,0.6271174133585055
+heartrate,12.684300433716077,9.736151323382762,lightgbm,15,64,120.2,,,
+gsr,6.870422341481835e-06,1.0159645426523659e-05,lightgbm,15,64,119.7,,,
